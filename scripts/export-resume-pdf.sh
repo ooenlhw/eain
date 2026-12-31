@@ -22,6 +22,6 @@ trap 'rm -rf "$profile_dir"' EXIT
   --no-pdf-header-footer \
   --user-data-dir="$profile_dir" \
   --print-to-pdf="$repo_dir/Eaindra-Naing-Flutter-Developer-Resume-2027.pdf" \
-  "file://$repo_dir/en-2027-flutter.html"
+  "file://$repo_dir/eain-2027-flutter.html"
 
 echo "Updated $repo_dir/Eaindra-Naing-Flutter-Developer-Resume-2027.pdf"
